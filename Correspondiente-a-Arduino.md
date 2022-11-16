@@ -1,1 +1,1 @@
-Welcome to the TC1004B_RETO_Equipo5 wiki!
+Primero que nada, fue necesario modificar nuestro programa Arduino para lograr manipular nuestra placa ESP32
