@@ -4,5 +4,18 @@ Una vez que hemos descargado el IDE de Arduino; nosotros trabajamos con la ... D
 
 ![Captura de pantalla (4243)](https://user-images.githubusercontent.com/103065341/202321632-b0769adc-5329-4388-b749-c8964d1bed04.png)
 
-Ahora bien, debemos agregar la librería correspondiente para la placa; para ello debemos ir a la pestaña de "Herramientas", en donde enseguida veremos la opción de "Administrar bibliotecas" 
+Ahora bien, debemos agregar la librería correspondiente para la placa; para ello debemos ir a la pestaña de "Herramientas", en donde enseguida veremos la opción de "Placa", nos colocamos sobre la opción "Gestor de tarjetas".
+
+![Captura de pantalla (4246)](https://user-images.githubusercontent.com/103065341/202324873-23f83826-8132-4d99-98cc-d6f27f35fb02.png)
+
+En dicha opción buscaremos e instalaremos la biblioteca correspondiente a nuestra placa (esp32). 
+
+![Captura de pantalla (4248)](https://user-images.githubusercontent.com/103065341/202325218-02009a8d-d958-481d-bd30-9118202ef2f4.png)
+
+Una vez instalada la biblioteca en nuestro IDE; regresaremos a la pestaña de "Herramientas", en donde iremos de nuevo a la opción de "Placa", una vez ahí denotaremos la biblioteca ya instalada como opción "ESP32 Arduino", y ahí buscaremos la opción "FireBeetle-ESP32" y la seleccionaremos.
+
+![Captura de pantalla (4250)](https://user-images.githubusercontent.com/103065341/202326290-f8812258-62ca-43ee-b22e-c277f92a97c6.png)
+
+Ya configurado todo lo anterior, estaremos listos para usar nuestra ESP32 con Arduino y nuestra computadora
+
 
