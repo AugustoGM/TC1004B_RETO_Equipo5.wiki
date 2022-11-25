@@ -8,12 +8,12 @@ Con lo que pudimos correctamente hacer las conexiones pertinentes con la protobo
 
 
 
-En este apartado se observan los números del 1 al 9 representados con 0 y 1 que son las letras que se van a encender dependiendo del diagrama para formar el número, también un 10 ya que a partir de este número en adelante se mandará un guión debido a que es un requisito que nos pide para cumplir con toda la funcionalidad del display, después se realizo que se pudieran leer los datos de la fyrebase de esta forma con la app inventor se inserta el dígito y el nombre del usuario y esto mismo se enviará a la fyrebase donde el esp32 lo leerá y lo mandará al display con el siguiente apartado de código:
+En este apartado se observan los números del 1 al 9 representados con 0 y 1 que son las letras que se van a encender dependiendo del diagrama para formar el número, también un 10 ya que a partir de este número en adelante se mandará un guión debido a que es un requisito que nos pide para cumplir con toda la funcionalidad del display, después se realizo que se pudieran leer los datos de la firebase de esta forma con la app inventor se inserta el dígito y el nombre del usuario y esto mismo se enviará a la firebase donde el esp32 lo leerá y lo mandará al display con el siguiente apartado de código:
 
 
 
 
-Una cosa importante de este apartado fue que como siempre el dígito que el usuario inserte en la app inventor será un string, en este caso en el código de Arduino tuvimos que hacer que ese string que se toma de la base de fyrebase y lo convierte a int para que sea un número que se pueda posteriormente mostrar correctamente en el display de esta forma:
+Una cosa importante de este apartado fue que como siempre el dígito que el usuario inserte en la app inventor será un string, en este caso en el código de Arduino tuvimos que hacer que ese string que se toma de la base de firebase y lo convierte a int para que sea un número que se pueda posteriormente mostrar correctamente en el display de esta forma:
 
 
 
