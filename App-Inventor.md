@@ -1,0 +1,15 @@
+Otro paso importante para el funcionamiento completo de todo el sistema, fue la creación de la aplicación que tendrá como objetivo el leer todos los datos que los sensores estén detectando que estos mismos gracias a la ESP32 se van mandando a la firebase la cual tendrá como objetivo mandar estos mismos datos a la aplicación. Además de que la aplicación tendrá también el funcionamiento de poder poner un dígito y un nombre de usuario, por lo que el dígito que se ponga se mostrará en el display que esta conectado en la protoboard a la ESP32.
+
+Primeramente entraremos a App Inventor IMT en la siguiente liga: http://www.appinventor.mit.edu
+Posteriormente le daremos en create Apps! y podremos iniciar sesión con google o crear una cuenta, después crearemos un proyecto para la visualización de la pantalla del celular que se verá de la forma siguiente:
+
+
+
+
+Ahora le añadiremos labels que mostrarán cada una de nuestras variables que se leerán desde la firebase y también añadiremos otros labels en 0 los cuales serán las cantidades que se estarán leyendo de cada sensor y que se irán imprimiendo en la aplicación. Continuaremos poniendo un txt para que el usuario pueda insertar el dígito y su nombre, y por último un botón de enviar que estará encargado de mandar este dígito y el nombre a la firebase que posteriormente el dígito que se imprima en la firebase se mostrará en nuestro display.
+<img width="577" alt="Captura de Pantalla 2022-11-25 a la(s) 17 27 24" src="https://user-images.githubusercontent.com/118226099/204062956-6f287e8a-cd17-4a50-b94e-bf1723e2452f.png">
+Otro punto importante esque debemos de añadir el elemento de la firebase en la aplicación para que se pueda leer correctamente, arrastrando este elemento abajo del celular que se observa en la pantalla, le daremos click y del lado derecho nos aparecerá un menú de **Properties** en el que debemos de ingresar el api Key de nuestra firebase y también el URL, al igual que donde dice ProjectBucket se deberá poner el nombre donde se estén poniendo todos los datos que captan los sensores en la firebase, en nuestro caso se llama **"test"** que es donde se estan mostrando todos los datos de los sensores en la firebase:
+<img width="474" alt="Captura de Pantalla 2022-11-25 a la(s) 17 28 22" src="https://user-images.githubusercontent.com/118226099/204062986-6bccd35a-5b6c-48ef-936e-8c67a481d518.png">
+<img width="223" alt="Captura de Pantalla 2022-11-25 a la(s) 17 30 27" src="https://user-images.githubusercontent.com/118226099/204063070-0abb9a64-3fb8-4be5-8755-abb3242030c3.png">
+<img width="400" alt="Captura de Pantalla 2022-11-25 a la(s) 17 31 11" src="https://user-images.githubusercontent.com/118226099/204063091-f68fbefc-a77b-4ae1-8e52-17fbcd5671b6.png">
+
