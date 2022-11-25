@@ -12,7 +12,13 @@ Ahora le añadiremos labels que mostrarán cada una de nuestras variables que se
 
 
 Otro punto importante esque debemos de añadir el elemento de la firebase en la aplicación para que se pueda leer correctamente, arrastrando este elemento abajo del celular que se observa en la pantalla, le daremos click y del lado derecho nos aparecerá un menú de **Properties** en el que debemos de ingresar el api Key de nuestra firebase y también el URL, al igual que donde dice ProjectBucket se deberá poner el nombre donde se estén poniendo todos los datos que captan los sensores en la firebase, en nuestro caso se llama **"test"** que es donde se estan mostrando todos los datos de los sensores en la firebase:
+
+
 <img width="474" alt="Captura de Pantalla 2022-11-25 a la(s) 17 28 22" src="https://user-images.githubusercontent.com/118226099/204062986-6bccd35a-5b6c-48ef-936e-8c67a481d518.png">
+
+
 <img width="223" alt="Captura de Pantalla 2022-11-25 a la(s) 17 30 27" src="https://user-images.githubusercontent.com/118226099/204063070-0abb9a64-3fb8-4be5-8755-abb3242030c3.png">
+
+
 <img width="400" alt="Captura de Pantalla 2022-11-25 a la(s) 17 31 11" src="https://user-images.githubusercontent.com/118226099/204063091-f68fbefc-a77b-4ae1-8e52-17fbcd5671b6.png">
 
