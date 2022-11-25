@@ -27,3 +27,7 @@ Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los da
 
 <img width="450" alt="Captura de Pantalla 2022-11-25 a la(s) 17 43 33" src="https://user-images.githubusercontent.com/118226099/204063532-ecff680f-a2a8-4a88-90bb-7cc0c04323a1.png">
 
+<img width="958" alt="Captura de Pantalla 2022-11-25 a la(s) 17 47 11" src="https://user-images.githubusercontent.com/118226099/204063695-7d75d7ff-227a-4ced-980c-d77005143779.png">
+
+Y por último se mostrará en el caso de que ingresemos un número mayor a 9 como en esta caso ingresamos un 12 y se mostrará en la pantalla de la app que el valor que ingresamos es mayor a 9 y también se observa en nuestro display que se muestra un guión debido a que es mayor que 9, en la base de datos de firebase se observa que datos se están leyendo y que el mensaje esta saliendo también en la firebase:
+
