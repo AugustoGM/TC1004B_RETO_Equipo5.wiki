@@ -4,8 +4,7 @@ Primeramente entraremos a App Inventor IMT en la siguiente liga: http://www.appi
 
 Posteriormente le daremos en create Apps! y podremos iniciar sesión con google o crear una cuenta, después crearemos un proyecto para la visualización de la pantalla del celular que se verá de la forma siguiente:
 
-
-
+<img width="651" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/204063172-4ba76e6f-93ed-476e-a9e1-8039b6af1764.png">
 
 Ahora le añadiremos labels que mostrarán cada una de nuestras variables que se leerán desde la firebase y también añadiremos otros labels en 0 los cuales serán las cantidades que se estarán leyendo de cada sensor y que se irán imprimiendo en la aplicación. Continuaremos poniendo un txt para que el usuario pueda insertar el dígito y su nombre, y por último un botón de enviar que estará encargado de mandar este dígito y el nombre a la firebase que posteriormente el dígito que se imprima en la firebase se mostrará en nuestro display.
 <img width="577" alt="Captura de Pantalla 2022-11-25 a la(s) 17 27 24" src="https://user-images.githubusercontent.com/118226099/204062956-6f287e8a-cd17-4a50-b94e-bf1723e2452f.png">
