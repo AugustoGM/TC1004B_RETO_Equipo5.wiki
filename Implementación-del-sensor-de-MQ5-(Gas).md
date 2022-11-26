@@ -11,4 +11,8 @@ Ya que hemos colocado nuestro sensor en la protoboard y hemos hecho las conexion
 ![image](https://user-images.githubusercontent.com/103065341/204063984-44b0ef38-0328-4c97-beeb-0968820cb380.png)
 
 
+Dentro de estas fotos, logramos apreciar los cables conectados a voltaje y tierra que están comuncados con la placa, además del jumper de salida analógica el cual se encuentra en su respectivo pin del sensor MQ5.
+Ahora bien, para lograr un adecuado funcionamiento del sensor acorde a los requerimientos solicitados en el reto, investigamos que gases medía este sensor con exactitud...
+
+
 
