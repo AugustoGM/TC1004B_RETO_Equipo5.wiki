@@ -21,6 +21,21 @@ Otro punto importante esque debemos de añadir el elemento de la firebase en la 
 
 Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los datos que están captando los sensores en ese preciso momento y se mostrará de la siguiente forma ya pudiendo poner el dígito y el nombre que queramos que de la misma forma ese dígito se estará mandando al display, Acá se observa que mandamos un 6 como dígito y se observa en el display y también se observan los datos que en ese momento los sensores estaban captando:
 
+![image](https://user-images.githubusercontent.com/118226099/204157399-50a7f697-6030-4749-b826-854de5dfaa42.png)
 
-Y por último se mostrará en el caso de que ingresemos un número mayor a 9 como en esta caso ingresamos un 12 y se mostrará en la pantalla de la app que el valor que ingresamos es mayor a 9 y también se observa en nuestro display que se muestra un guión debido a que es mayor que 9, en la base de datos de firebase se observa que datos se están leyendo y que el mensaje esta saliendo también en la firebase:
+![image](https://user-images.githubusercontent.com/118226099/204157367-c679db3d-8c21-451b-bf8c-c5ade1695064.png)
+
+Con ello podemos definir el código que tenemos en python el cual ayuda a este apartado, debido a que cuando el número sea menor que 9 se mantendrá en el campo de usuario el nombre de la persona que se mando por la app inventor ya que de esta forma se observan los bloques de la app Inventor, los cuales se indican con este apartado que ayuda a que cuando la persona ingrese los datos en los campos de texto y le de click al botón enviar, se obtendrán estos datos y se mandarán a la firebase de forma correcta
+
+<img width="693" alt="Captura de Pantalla 2022-11-27 a la(s) 14 12 40" src="https://user-images.githubusercontent.com/118226099/204157482-f6e36f26-47b6-427e-9d0a-e9cdc3a5bb10.png">
+
+Por otra parte tenemos este apartado de bloques que hace que de la firebase se puedan ir leyendo todos los datos correctamente y también se pueda leer el apartado de usuario para que con ayuda del código de python cuando el dígito sea mayor que 9 en este campo de usuario pueda leer el mensaje de "El número es mayor que 9" que se envía de python a la firebase y pueda obtener el valor y así mostrarlo en el campo de usuario:
+
+<img width="531" alt="Captura de Pantalla 2022-11-27 a la(s) 14 15 13" src="https://user-images.githubusercontent.com/118226099/204157593-e66286fa-5158-4fbb-87f2-fe6b1b41eb48.png">
+
+
+Y por último se mostrará en el caso de que ingresemos un número mayor a 9 como en esta caso ingresamos un 12 y se mostrará en la pantalla de la app que el valor que ingresamos es mayor a 9 debido a que como tenemos el código de python hacemos una condicional la cual identifique este caso y mande el mensaje a la firebase
+
+
+ y también se observa en nuestro display que se muestra un guión debido a que es mayor que 9, en la base de datos de firebase se observa que datos se están leyendo y que el mensaje esta saliendo también en la firebase:
 
