@@ -4,7 +4,7 @@ Para implementar el sensor MQ5 (Gas) fue necesario encontrar y basarnos en una i
 
 ![Captura de pantalla (4256)](https://user-images.githubusercontent.com/103065341/204063170-08ceec1a-79fa-482d-9ec3-3eb4d4849d85.png)
 
-Cómo podemos observar, ocuparemos 3 jumpers, uno para la salida analógica, otro para comunicar con tierra (ground) y otro para comunicar con voltaje (volt); en esta imagen el jumper de la salida analógica va con el IO4, en nuestro caso lo hemos conectado en el GIOP39. Cabe señalar que este sensor cuenta con dos diferentes salidas, cómo ya se mencionó está la análoga y también la digital, en este solo hemos conectado el pin de la salida análoga ya que la salida digital únicamente lee 0 y 1 (podría decirse que true y false) y la análoga de 0 a 1024, en este caso cómo estamos imprimiendo la detección de gas en partes por millón, optamos por la salida análoga.
+Cómo podemos observar, ocuparemos 3 jumpers, uno para la salida analógica, otro para comunicar con tierra (ground) y otro para comunicar con voltaje (volt); en esta imagen el jumper de la salida analógica va con el IO4, en nuestro caso lo hemos conectado en el GIOP39. Cabe señalar que este sensor cuenta con dos diferentes salidas, cómo ya se mencionó está la análoga y también la digital, en este solo hemos conectado el pin de la salida análoga ya que la salida digital únicamente lee 0 y 1 (podría decirse que true y false) y la análoga números enteros, en este caso cómo estamos imprimiendo la detección de gas en partes por millón, optamos por la salida análoga.
 
 Ya que hemos colocado nuestro sensor en la protoboard y hemos hecho las conexiones pertinentes con la ESP32, nos debería de quedar lo siguiente...
 
