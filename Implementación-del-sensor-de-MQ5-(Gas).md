@@ -15,6 +15,9 @@ Ya que hemos colocado nuestro sensor en la protoboard y hemos hecho las conexion
 Dentro de estas fotos, logramos apreciar los cables conectados a voltaje y tierra que están comunicados con la placa, además del jumper de salida analógica el cual se encuentra en su respectivo pin del sensor MQ5.
 Ahora bien, para lograr un adecuado funcionamiento del sensor acorde a los requerimientos solicitados en el reto, investigamos que gases medía este sensor con exactitud. Principalmente el MQ5 detecta el gas natural, por lo que juntamos de igual forma un encendedor casero para realizar pruebas.
 
+Para hacer que nuestro sensor funcione de manera correcta, buscamos de igual manera un código que se adecuara a lo que buscábamos modelar; en este link encontramos un código tanto para la salida digital cómo para la análoga.
+https://www.luisllamas.es/arduino-detector-gas-mq/ 
+
 Ahora bien, una vez explicada la parte de las conexiones, pasaremos al código que utilizamos para el funcionamiento del sensor de gas; primeramente veamos la parte de arduino.
 
 ![Captura de pantalla (4258)](https://user-images.githubusercontent.com/103065341/204119889-3f378381-42d8-4d33-b582-728bc1a2731b.png)
@@ -29,6 +32,18 @@ En esta linea de código guardaremos en una variable de tipo int denominada cóm
 
 Finalmente este bloque de instrucciones en donde tenemos un condicional (if - else) nos sirve para mandar lo que detecte el sensor a la dirección 'test' en la base de datos de firebase, mandando la variable de 'gas' que hemos creado antes. Si lo logra subir, nos mandará la dirección a la cual se ha mandado lo que detectó el sensor y el tipo de dato que se ha enviado (en este caso es int).
 
-//Captura app inventor codigo
+Una vez que corramos nuestro programa, y que hagamos las pruebas pertinentes con un encendedor de cocina casero (detectando gas natural); de Arduino se subirán estos datos a test en firebase, y observaremos lo siguiente...
 
-//captura app inventor celular
+![image](https://user-images.githubusercontent.com/103065341/204156863-6d1e14c4-af33-47de-9c70-211b7b091af6.png)
+
+
+Lo que modificaremos en el bloque de código de app inventor para obtener el valor de gas que se ha subido a la firebase y mostrarlo en la app fue lo siguiente...
+
+![image](https://user-images.githubusercontent.com/103065341/204156389-92f8e2dd-bd13-4dbc-8910-49830877c472.png)
+
+Cómo se puede observar, en dicho bucle, tenemos un else if que servirá para el gas; se obtendrá el tag de la variable tipo int en Arduino "gas" que guarda el valor que se sube en la base de datos. Entonces, mediante un set, establece dicho valor de gas en la label de texto correspondiente a gas en la aplicación.
+
+Finalmente, escanearemos desde nuestro celular el código de App Inventor y veremos los resultados.
+
+![image](https://user-images.githubusercontent.com/103065341/204157046-925bc8e3-884a-4af6-bdd2-e15c414e98a2.png)
+
