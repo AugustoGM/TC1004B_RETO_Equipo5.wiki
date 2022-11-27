@@ -18,4 +18,11 @@ Una vez instalada la biblioteca en nuestro IDE; regresaremos a la pestaña de "H
 
 Ya configurado todo lo anterior, estaremos listos para usar nuestra ESP32 con Arduino y nuestra computadora
 
+# Bibliotecas generales a instalar 
+Cabe destacar que para el correcto funcionamiento del código en Arduino, fue necesario instalar las siguientes bibliotecas relacionadas al uso de la placa y lograr conectarla mediante red a la base de datos en firebase.
+
+![image](https://user-images.githubusercontent.com/103065341/204116075-c05c1e26-6713-4da7-9033-8b0f61e5d8a5.png)
+
+
+![image](https://user-images.githubusercontent.com/103065341/204116081-7d3b5b11-42db-48b7-823e-aed14d6bdf32.png)
 
