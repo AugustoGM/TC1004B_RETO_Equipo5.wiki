@@ -41,7 +41,7 @@ Lo que modificaremos en el bloque de código de app inventor para obtener el val
 
 ![image](https://user-images.githubusercontent.com/103065341/204156389-92f8e2dd-bd13-4dbc-8910-49830877c472.png)
 
-Cómo se puede observar, en dicho bucle, tenemos un else if que servirá para el gas; se obtendrá el tag de la variable tipo int en Arduino "gas" que guarda el valor que se sube en la base de datos. Entonces, mediante un set, establece dicho valor de gas en la label de texto correspondiente a gas en la aplicación.
+Cómo se puede observar, en dicho bucle, tenemos un else if que servirá para el gas; se obtendrá el tag de la variable tipo int que hemos nombrado en firebase "gas" que guarda el valor que ya se encuentra subido en la base de datos. Entonces, mediante un set, establece dicho valor de gas en la label de texto correspondiente a gas en la aplicación.
 
 Finalmente, escanearemos desde nuestro celular el código de App Inventor y veremos los resultados.
 
