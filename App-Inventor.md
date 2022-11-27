@@ -18,7 +18,6 @@ Otro punto importante esque debemos de añadir el elemento de la firebase en la 
 <img width="223" alt="Captura de Pantalla 2022-11-25 a la(s) 17 30 27" src="https://user-images.githubusercontent.com/118226099/204063070-0abb9a64-3fb8-4be5-8755-abb3242030c3.png">
 
 
-<img width="400" alt="Captura de Pantalla 2022-11-25 a la(s) 17 31 11" src="https://user-images.githubusercontent.com/118226099/204063091-f68fbefc-a77b-4ae1-8e52-17fbcd5671b6.png">
 
 Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los datos que están captando los sensores en ese preciso momento y se mostrará de la siguiente forma ya pudiendo poner el dígito y el nombre que queramos que de la misma forma ese dígito se estará mandando al display, Acá se observa que mandamos un 6 como dígito y se observa en el display y también se observan los datos que en ese momento los sensores estaban captando:
 
