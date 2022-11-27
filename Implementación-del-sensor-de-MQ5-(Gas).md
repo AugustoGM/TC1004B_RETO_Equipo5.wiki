@@ -4,7 +4,8 @@ Para implementar el sensor MQ5 (Gas) fue necesario encontrar y basarnos en una i
 
 ![Captura de pantalla (4256)](https://user-images.githubusercontent.com/103065341/204063170-08ceec1a-79fa-482d-9ec3-3eb4d4849d85.png)
 
-Cómo podemos observar, ocuparemos 3 jumpers, uno para la salida analógica, otro para comunicar con tierra (ground) y otro para comunicar con voltaje (volt); en esta imagen el jumper de la salida analógica va con el IO4, en nuestro caso lo hemos conectado en el GIOP39.
+Cómo podemos observar, ocuparemos 3 jumpers, uno para la salida analógica, otro para comunicar con tierra (ground) y otro para comunicar con voltaje (volt); en esta imagen el jumper de la salida analógica va con el IO4, en nuestro caso lo hemos conectado en el GIOP39. Cabe señalar que este sensor cuenta con dos diferentes salidas, cómo ya se mencionó está la análoga y también la digital, en este solo hemos conectado el pin de la salida análoga ya que la salida digital únicamente lee 0 y 1 (podría decirse que true y false) y la análoga de 0 a 1024, en este caso cómo estamos imprimiendo la detección de gas en partes por millón, optamos por la salida análoga.
+
 Ya que hemos colocado nuestro sensor en la protoboard y hemos hecho las conexiones pertinentes con la ESP32, nos debería de quedar lo siguiente...
 
 
@@ -16,6 +17,18 @@ Ahora bien, para lograr un adecuado funcionamiento del sensor acorde a los reque
 
 Ahora bien, una vez explicada la parte de las conexiones, pasaremos al código que utilizamos para el funcionamiento del sensor de gas; primeramente veamos la parte de arduino.
 
+![Captura de pantalla (4258)](https://user-images.githubusercontent.com/103065341/204119889-3f378381-42d8-4d33-b582-728bc1a2731b.png)
 
+Primeramente se definirá una variable que guardará el pin en el que se encuentra conectada la salida analógica, en la imagen podemos observar que se encuentra comentada la variable para la salida digital, sin embargo no hacemos uso de la misma. 
 
+![Captura de pantalla (4260)](https://user-images.githubusercontent.com/103065341/204120424-c76c7475-b8d3-4b19-aa94-7b385ef8226b.png)
 
+En esta linea de código guardaremos en una variable de tipo int denominada cómo gas; el resultado de la función analogRead() que recibe cómo parámetro el pin de  la salida análoga que hemos guardado antes. Además de un delay de un segundo.
+
+![Captura de pantalla (4262)](https://user-images.githubusercontent.com/103065341/204122843-4c946808-539d-42d2-acd2-5948b0823167.png)
+
+Finalmente este bloque de instrucciones en donde tenemos un condicional (if - else) nos sirve para mandar lo que detecte el sensor a la dirección 'test' en la base de datos de firebase, mandando la variable de 'gas' que hemos creado antes. Si lo logra subir, nos mandará la dirección a la cual se ha mandado lo que detectó el sensor y el tipo de dato que se ha enviado (en este caso es int).
+
+//Captura app inventor codigo
+
+//captura app inventor celular
