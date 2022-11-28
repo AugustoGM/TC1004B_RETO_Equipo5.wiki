@@ -45,7 +45,9 @@ Una vez implementada de forma correcta la práctica, nos dimos cuenta que podía
 Con ello pasaremos a explicar lo que se fue modificando en el código de Arduino
 En las primeras líneas de código se incluyen las diferentes librerías necesarias para el funcionamiento, además, se definen usuarios para indicar la cuenta con la que se está registrada la base de datos y la cuenta del usuario que ya está registrado en dicha base. También se configura la red y los datos necesarios para conectarse a la base.
 
-<img width="586" alt="Captura de Pantalla 2022-11-18 a la(s) 13 34 24" src="https://user-images.githubusercontent.com/118226099/202787633-ecdb6201-7d9b-48d9-901f-3f8387f30fb6.png"> <img width="586" alt="Captura de Pantalla 2022-11-18 a la(s) 13 34 24" src="https://user-images.githubusercontent.com/118226099/202787697-cede33e4-7e07-40a0-9ee0-eced20eb15e7.png">
+![image](https://user-images.githubusercontent.com/105377449/204367442-84ac86e4-6d1e-40b8-8b86-179d30b45f61.png)
+
+![image](https://user-images.githubusercontent.com/105377449/204367843-45cd83b4-d86d-4679-9af1-4f2302ebceef.png)
 
 La primera función de tipo void llamada setup se encarga de hacer la conexión a la red anteriormente indicada. Siguiendo diferentes instrucciones dependiendo si se logró o no la conexión, además, despliega información sobre el estado en el que se encuentra la conexión, la cual se puede visualizar en la consola, para esto se ocupan funciones dadas por librerías como wiFi, donde disconnect nos muestra justamente si se está desconectado de la red.
 
