@@ -2,6 +2,10 @@ Continuando con la implementación de otro sensor, seguimos ahora con el de movi
 
 <img width="716" alt="Captura de Pantalla 2022-11-28 a la(s) 2 29 25" src="https://user-images.githubusercontent.com/118226099/204229891-4bafba3c-a10f-49d5-affb-31a78780a428.png">
 
+<img width="977" alt="Captura de Pantalla 2022-11-28 a la(s) 3 50 33" src="https://user-images.githubusercontent.com/118226099/204247074-0df713a3-a786-438e-9d31-edafd97dae29.png">
+
+<img width="930" alt="Captura de Pantalla 2022-11-28 a la(s) 3 50 48" src="https://user-images.githubusercontent.com/118226099/204247136-b54431ce-e93c-4e27-b693-95127b44ee0e.png">
+
 Teniendo ahora como inicio un código base el cuál ocupamos de la siguiente liga:
 y lo fuimos modificando a nuestra conveniencia para conectar correctamente todo y poder hacerlo funcionar de forma adecuada, por lo que a continuación primeramente observamos que vamos a declarar los int de la conexión digital del pin 15 de la ESP32, al igual que debemos inicializar con un estado recurrente del pin el cual principalmente estará en lOW como se puede observar en este apartado del código:
 
@@ -16,6 +20,8 @@ Ahora podremos mandar lo que se estará detectando a la firebase, por lo que hac
 <img width="520" alt="Captura de Pantalla 2022-11-28 a la(s) 2 43 45" src="https://user-images.githubusercontent.com/118226099/204232639-91f5bf04-9cac-497d-b073-8acadc6d8c27.png">
 
 Finalmente podemos hacer una prueba con la app de MIT app inventor la cual como ya explicamos en el apartado de App Inventor se va a leer este valor de la firebase y se va a mostrar también en la app. Teniendo como un ejemplo la siguiente prueba en la cual observamos que se esta mandando un 1 debido a que se esta detectando el movimiento de mi mano por el sensor y también se muestra correctamente en la firebase.
+
+<img width="613" alt="Captura de Pantalla 2022-11-28 a la(s) 3 51 34" src="https://user-images.githubusercontent.com/118226099/204247325-0a62d7bb-bbe2-407b-b621-4093a4ca6eb7.png">
 
 <img width="309" alt="Captura de Pantalla 2022-11-28 a la(s) 2 45 34" src="https://user-images.githubusercontent.com/118226099/204232998-411f5fee-3146-4612-b091-b468ce2f54e3.png">
 
