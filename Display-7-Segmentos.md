@@ -2,7 +2,7 @@ Empezando con la implementación del display de 7 segmentos, primeramente se uti
 
 <img width="802" alt="Captura de Pantalla 2022-11-25 a la(s) 16 35 10" src="https://user-images.githubusercontent.com/118226099/204060642-10690aa4-665b-47af-97c8-f2686cd44f06.png">
 
-además de que en el código de Arduino en el apartado de int LEDS se tienen que declarar correctamente el número de los pines que están conectados a la ESP32 para mostrar correctamente la funcionalidad de la representación de los números.
+Además de que en el código de Arduino en el apartado de int LEDS se tienen que declarar correctamente el número de los pines que están conectados a la ESP32 para mostrar correctamente la funcionalidad de la representación de los números.
 
 <img width="562" alt="Captura de Pantalla 2022-11-27 a la(s) 22 57 41" src="https://user-images.githubusercontent.com/118226099/204197251-f53cc751-79bb-40c1-bfa4-01f1ca4e8ab4.png">
 
@@ -16,7 +16,7 @@ Siguiendo con la función de void en la cual pondremos los 10 casos para que se 
 
 <img width="639" alt="Captura de Pantalla 2022-11-27 a la(s) 23 47 51" src="https://user-images.githubusercontent.com/118226099/204203234-ef2b6154-7c97-42e7-9e90-43313378ab4e.png">
 
-En otro caso con el ultimo caso de default en Arduino estamos haciendo que cuando los números que se van insertando en la app sean mayor que 9 se puedan mostrar en el display como un guion el cual declaramos como "ten" el cual prende solo el LED de la letra g para que se pueda mostrar un guión.
+En otro caso con el ultimo caso de default en Arduino estamos haciendo que cuando los números que se van insertando en la app sean mayor que 9 se puedan mostrar en el display un guion el cual declaramos en el arreglo anteriormente de "ten" el cual prende solo el LED de la letra **g** para que se pueda mostrar un guión.
 
 <img width="629" alt="Captura de Pantalla 2022-11-27 a la(s) 23 44 39" src="https://user-images.githubusercontent.com/118226099/204202838-68055e87-3d94-4885-a1f9-d12f11435fc9.png">
 
