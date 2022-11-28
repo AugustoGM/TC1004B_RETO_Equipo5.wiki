@@ -23,7 +23,21 @@ También se muestra en otro caso el guión si esque el dígito que se inserta es
 
 
 
-Por último se ocupo de un código base para conectar este dígito que se inserta con el programa de Python haciendo que Python pueda mandar un mensaje a la app Inventor que se va a mostrar en la aplicación, el cual indicara que el número es mayor a 9 y de otra forma si esque el número es menor que 9, se leerá correctamente dentro de python mostrándolo en la consola y también mandándolo a python para que así también el ESP32 lo pueda leer de la base de datos:
+Por último se ocupo de un código base para conectar este dígito que se inserta con el programa de Python haciendo que Python pueda mandar un mensaje a la app Inventor que se va a mostrar en la aplicación, el cual indicara que el número es mayor a 9 y de otra forma si esque el número es menor que 9, se leerá correctamente dentro de python mostrándolo en la consola y también mandándolo a python para que así también el ESP32 lo pueda leer de la base de datos. Primeramente observamos que el código de python va a inicializar la firebase con nuestros datos que fueron copiados del apartado de la firebase
+
+<img width="910" alt="Captura de Pantalla 2022-11-27 a la(s) 22 46 59" src="https://user-images.githubusercontent.com/118226099/204196055-60730e5c-1dbd-4642-8069-7f159386de29.png">
+
+Después inicializamos una variable para inicializarla la firebase con los datos que se ecuentran en config, y con la ayuda del .child se puede llamar el apartado de **"test"** de nuestra firebase haciendo que con el condicional primer condicional if se obtenga el valor del numero y siguiendo con el segundo condicional if pueda tomar en cuenta ese numero y compararlo si esque es mayor a 9, se imprimirá en la firebase en el campo usuario que el elemento es mayor a 9, en la app del celular en se mostrará en **"Usuario:"** ese mensaje y finalmente en el display se mostrará el guión
+
+<img width="1065" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 11" src="https://user-images.githubusercontent.com/118226099/204196512-8e127db0-b1e1-4ed2-8f51-f9f2b3ae27bc.png">
+
+<img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 22" src="https://user-images.githubusercontent.com/118226099/204196542-aafcb2a7-4973-428d-9210-0e70ae10a8b4.png">
+
+También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python que se observa de esta forma:
+
+<img width="327" alt="Captura de Pantalla 2022-11-27 a la(s) 22 45 18" src="https://user-images.githubusercontent.com/118226099/204195883-4903861d-c955-4927-bd15-8a855872d66d.png">
+
+<img width="221" alt="Captura de Pantalla 2022-11-27 a la(s) 22 45 36" src="https://user-images.githubusercontent.com/118226099/204195915-ae766bd1-81a7-4d63-a83d-7c2a275b025e.png">
 
 
 
