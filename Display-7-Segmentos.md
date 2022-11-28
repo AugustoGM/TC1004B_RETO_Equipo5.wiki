@@ -24,8 +24,15 @@ Después inicializamos una variable para inicializarla la firebase con los datos
 
 <img width="1065" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 11" src="https://user-images.githubusercontent.com/118226099/204196512-8e127db0-b1e1-4ed2-8f51-f9f2b3ae27bc.png">
 
+Primeramente en tanto en la firebase como en la app no se mostrará el mensaje de el **"elemento es mayor a 9"** , debido a que aun no se estará corriendo el programa de python.
+
+
+
+Pero ya cuando le demos Ejecutar al script de python ya tanto en la firebase como en la app se mostrara el mensaje **"el elemento es mayor a 9"**
+
 <img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 22" src="https://user-images.githubusercontent.com/118226099/204196542-aafcb2a7-4973-428d-9210-0e70ae10a8b4.png">
 
+<img width="330" alt="Captura de Pantalla 2022-11-27 a la(s) 23 15 38" src="https://user-images.githubusercontent.com/118226099/204199277-0a8e9fd9-a582-4cd4-ba80-8cb7f6a9cb2f.png">
 
 **La forma representada de cuando un número es mayor a 9: (Se representará en guión)**
 
