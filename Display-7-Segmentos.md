@@ -44,7 +44,7 @@ Observándose de esta forma:
 
 Copiando así los datos que aparecen en config, en el código de python en el mismo apartado de config:
 
-<img width="910" alt="Captura de Pantalla 2022-11-27 a la(s) 22 46 59" src="https://user-images.githubusercontent.com/118226099/204196055-60730e5c-1dbd-4642-8069-7f159386de29.png">
+<img width="1151" alt="Captura de Pantalla 2022-11-28 a la(s) 13 43 36" src="https://user-images.githubusercontent.com/118226099/204366702-064b36df-8148-4534-bf3d-0a09009fee94.png">
 
 Después inicializamos una variable para inicializarla la firebase con los datos que se ecuentran en config, y con la ayuda del .child se puede llamar el apartado de **"test"** de nuestra firebase haciendo que con el condicional primer condicional if se obtenga el valor del numero y siguiendo con el segundo condicional if pueda tomar en cuenta ese numero y compararlo si esque es mayor a 9, se imprimirá en la firebase en el campo usuario que el elemento es mayor a 9, en la app del celular en se mostrará en **"Usuario:"** ese mensaje y finalmente en el display se mostrará el guión
 
