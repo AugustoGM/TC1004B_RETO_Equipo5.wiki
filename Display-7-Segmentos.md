@@ -26,7 +26,9 @@ Después inicializamos una variable para inicializarla la firebase con los datos
 
 Primeramente en tanto en la firebase como en la app no se mostrará el mensaje de el **"elemento es mayor a 9"** , debido a que aun no se estará corriendo el programa de python.
 
+<img width="335" alt="Captura de Pantalla 2022-11-27 a la(s) 23 16 15" src="https://user-images.githubusercontent.com/118226099/204199374-655d0397-af72-436b-85bb-6b24969b9671.png">
 
+<img width="334" alt="Captura de Pantalla 2022-11-27 a la(s) 23 16 39" src="https://user-images.githubusercontent.com/118226099/204199416-99d1c2a9-082d-4ebf-9b3f-0f83a3fbcf26.png">
 
 Pero ya cuando le demos Ejecutar al script de python ya tanto en la firebase como en la app se mostrara el mensaje **"el elemento es mayor a 9"**
 
