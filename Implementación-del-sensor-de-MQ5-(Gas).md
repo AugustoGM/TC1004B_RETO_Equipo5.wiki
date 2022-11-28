@@ -15,6 +15,11 @@ Ya que hemos colocado nuestro sensor en la protoboard y hemos hecho las conexion
 Dentro de estas fotos, logramos apreciar los cables conectados a voltaje y tierra que están comunicados con la placa, además del jumper de salida analógica el cual se encuentra en su respectivo pin del sensor MQ5.
 Ahora bien, para lograr un adecuado funcionamiento del sensor acorde a los requerimientos solicitados en el reto, investigamos que gases medía este sensor con exactitud. Principalmente el MQ5 detecta el gas natural, por lo que juntamos de igual forma un encendedor casero para realizar pruebas.
 
+![image](https://user-images.githubusercontent.com/103065341/204363372-f41a0aba-7faa-4105-99e8-b60ce22c210b.png)
+
+![image](https://user-images.githubusercontent.com/103065341/204363419-ab062bec-9003-4e62-b630-e74ba7bad992.png)
+
+
 Para hacer que nuestro sensor funcione de manera correcta, buscamos de igual manera un código que se adecuara a lo que buscábamos modelar; en este link encontramos un código tanto para la salida digital cómo para la análoga.
 https://www.luisllamas.es/arduino-detector-gas-mq/ 
 
