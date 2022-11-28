@@ -10,7 +10,21 @@ Con lo que pudimos correctamente hacer las conexiones pertinentes con la protobo
 
 <img width="490" alt="Captura de Pantalla 2022-11-27 a la(s) 22 58 11" src="https://user-images.githubusercontent.com/118226099/204197315-61d54d8d-6176-4602-b624-87b4009ed399.png">
 
-Una cosa importante de este apartado fue que como siempre el numero que el usuario inserte en la app inventor será un string, en este caso en el código de Arduino tuvimos que hacer que ese string que se toma de la base de firebase, lo convierta a int con la función de toInt para que sea un número que se pueda posteriormente mostrar correctamente en el display de esta forma: (En este caso probamos con el 6)
+Siguiendo con la función de void en la cual pondremos los 10 casos para que se llame a cada valor que tendrá el display dependiendo del valor de entrada que este en la firebase, poniendo los primeros 9 casos que llamaran a los arreglos de los números declarados anteriormente con lo cual se prenderán las Letras de los LEDS del display dependiendo de cada caso.
+
+<img width="724" alt="Captura de Pantalla 2022-11-27 a la(s) 23 47 29" src="https://user-images.githubusercontent.com/118226099/204203187-c1eb0288-fb14-4287-b606-4b078627e7a0.png">
+
+<img width="639" alt="Captura de Pantalla 2022-11-27 a la(s) 23 47 51" src="https://user-images.githubusercontent.com/118226099/204203234-ef2b6154-7c97-42e7-9e90-43313378ab4e.png">
+
+En otro caso con el ultimo caso de default en Arduino estamos haciendo que cuando los números que se van insertando en la app sean mayor que 9 se puedan mostrar en el display como un guion el cual declaramos como "ten" el cual prende solo el LED de la letra g para que se pueda mostrar un guión.
+
+<img width="629" alt="Captura de Pantalla 2022-11-27 a la(s) 23 44 39" src="https://user-images.githubusercontent.com/118226099/204202838-68055e87-3d94-4885-a1f9-d12f11435fc9.png">
+
+**La forma representada de cuando un número es mayor a 9: (Se representará en guión)**
+
+<img width="143" alt="Captura de Pantalla 2022-11-27 a la(s) 22 54 30" src="https://user-images.githubusercontent.com/118226099/204196886-739b1e07-f5e0-4f7e-bca9-d52d36189faa.png">
+
+Una cosa importante de este apartado fue que como siempre el numero que el usuario inserte en la app inventor será un string, en este caso en el código de Arduino tuvimos que hacer que ese string que se esta mandando de la app inventor a la firebase, el display lo pueda tomar de la base de firebase como un int por lo que hicimos que se convierta ese string que se esta obteniendo con el getString a int con la función de toInt para que sea un número que se pueda posteriormente mostrar correctamente en el display de esta forma: (En este caso probamos con el 6)
 
 <img width="113" alt="Captura de Pantalla 2022-11-27 a la(s) 23 03 08" src="https://user-images.githubusercontent.com/118226099/204197809-14305731-66b3-49af-9405-775ea55c5e30.png">
 
@@ -39,10 +53,6 @@ Pero ya cuando le demos Ejecutar al script de python ya tanto en la firebase com
 <img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 22" src="https://user-images.githubusercontent.com/118226099/204196542-aafcb2a7-4973-428d-9210-0e70ae10a8b4.png">
 
 <img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 23 15 38" src="https://user-images.githubusercontent.com/118226099/204199277-0a8e9fd9-a582-4cd4-ba80-8cb7f6a9cb2f.png">
-
-**La forma representada de cuando un número es mayor a 9: (Se representará en guión)**
-
-<img width="143" alt="Captura de Pantalla 2022-11-27 a la(s) 22 54 30" src="https://user-images.githubusercontent.com/118226099/204196886-739b1e07-f5e0-4f7e-bca9-d52d36189faa.png">
 
 También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python, gracias a que al final con los print de los users.key y users.val, se van a estar imprimiendo los datos completos de la firebase ya que no tenemos la condicional if como anteriormente la teníamos de que solo se iba a tomar la etiqueta de "numero" de la firebase.
 
