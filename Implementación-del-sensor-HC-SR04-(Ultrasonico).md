@@ -29,7 +29,7 @@ Finalmente este bloque de instrucciones en donde tenemos un condicional (if - el
 
 Una vez que corramos nuestro programa, y que hagamos las pruebas pertinentes poniendo cualquier objeto enfrente de nuestro sensor a la distancia que queramos que mida, de Arduino se subirán estos datos a test en firebase, y observaremos lo siguiente...
 
-//captura test firebase
+![image](https://user-images.githubusercontent.com/103065341/204202980-fdd99671-45c6-4a73-be50-79707cf72381.png)
 
 Lo que modificaremos en el bloque de código de app inventor para obtener el valor de distancia que se ha subido a la firebase y mostrarlo en la app fue lo siguiente...
 
