@@ -40,7 +40,10 @@ Pero ya cuando le demos Ejecutar al script de python ya tanto en la firebase com
 
 <img width="143" alt="Captura de Pantalla 2022-11-27 a la(s) 22 54 30" src="https://user-images.githubusercontent.com/118226099/204196886-739b1e07-f5e0-4f7e-bca9-d52d36189faa.png">
 
-También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python que se observa de esta forma:
+También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python:
+
+ 
+De otra forma cuando se tenga un número que sea menor a 9 y corramos el programa de python, no mandará ningún mensaje solo la lectura de los sensores aparecerá correctamente en la consola de python:
 
 <img width="327" alt="Captura de Pantalla 2022-11-27 a la(s) 22 45 18" src="https://user-images.githubusercontent.com/118226099/204195883-4903861d-c955-4927-bd15-8a855872d66d.png">
 
