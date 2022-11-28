@@ -45,5 +45,5 @@ Cómo se puede observar, en dicho bucle, tenemos un else if que servirá para el
 
 Finalmente, escanearemos desde nuestro celular el código de App Inventor y veremos los resultados.
 
-![image](https://user-images.githubusercontent.com/103065341/204157046-925bc8e3-884a-4af6-bdd2-e15c414e98a2.png)
+![image](https://user-images.githubusercontent.com/103065341/204182361-f79c4511-d391-4ad8-8843-a71829fb9295.png)
 
