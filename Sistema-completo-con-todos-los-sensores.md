@@ -22,6 +22,8 @@ Además de la correcta implementación de los sensores dentro de Arduino, para p
 
 ## CONCLUSIONES
 Mediante la elaboración de este reto pudimos aprender sobre el uso de sensores que miden cantidades físicas, el cómo conectarlos mediante el uso de jumpers y cómo poder relacionar y entender los diferentes pins con los que cuenta cada uno de ellos, tanto ground cómo voltaje y las salidas tanto análogas cómo digitales.
+
 Además, pudimos codificar e implementar correctamente en Arduino los sensores y las conexiones tanto a la base de datos cómo a la red. Modificando a nuestros datos de conexión (usuario y contraseña) tanto de red cómo de firebase (aquí rescatamos el APIKEY, DATABASE URL). Dándonos cuenta que a diferencia de usar la red de nuestros teléfonos, la red empresarial del Tec permite una mejor respuesta en tiempo por parte de la ejecución del código y la subida de las medidas.
+
 Finalmente el uso de App Inventor nos permitió jugar con la interfaz y determinar los sensores a ocupar, codificando en bloque el cómo subir a la aplicación los datos que se encuentran en firebase, además de la implementación del código para el sensor, en el cual los bloques nos permiten subir a la base de datos dos variables para el nombre y dígito (que posteriormente se mostrarán en la base de datos, aplicación y display de 7 segmentos).
 Por lo cual, podemos decir que este reto englobó diversos conocimientos tanto del área de robótica cómo de programación.
