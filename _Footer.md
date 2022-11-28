@@ -8,3 +8,18 @@ Primeramente, se inicia sesión en Firebase o se crea una en caso de no contar c
 
 ![image](https://user-images.githubusercontent.com/105377449/204257958-86eb06ac-6f82-453b-8219-9713da7dc2a4.png)
 
+Al crear un proyecto el primer paso es nombrarlo.
+
+![image](https://user-images.githubusercontent.com/105377449/204258872-95704041-d238-478c-af0a-52ffb202b6fc.png)
+
+Seguido de esto, se da la opción de habilitar Google Analytics, la cual no es necesaria para esta actividad.
+
+![image](https://user-images.githubusercontent.com/105377449/204259077-855a6cdd-8b99-469e-b970-3e33f4f69e06.png)
+
+Con esto hecho, esperamos a que se cree el proyecto y podremos acceder a la página principal que servirá como consola del mismo.
+
+![image](https://user-images.githubusercontent.com/105377449/204259310-e8157825-7318-4f15-a217-a6dd116ef02a.png)
+
+
+
+
