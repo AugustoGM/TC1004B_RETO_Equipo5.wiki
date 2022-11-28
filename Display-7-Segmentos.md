@@ -50,5 +50,5 @@ De otra forma cuando se tenga un número que sea menor a 9 y corramos el program
 
 <img width="300" alt="Captura de Pantalla 2022-11-27 a la(s) 23 11 45" src="https://user-images.githubusercontent.com/118226099/204198848-a3719bc3-50ab-4624-ae12-216d686b7d6b.png">
 
-<img width="300" alt="Captura de Pantalla 2022-11-27 a la(s) 23 12 07" src="https://user-images.githubusercontent.com/118226099/204198890-ab023630-68b3-4f42-b063-10ae0046a229.png">
+<img width="290" alt="Captura de Pantalla 2022-11-27 a la(s) 23 12 07" src="https://user-images.githubusercontent.com/118226099/204198890-ab023630-68b3-4f42-b063-10ae0046a229.png">
 
