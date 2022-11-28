@@ -10,7 +10,9 @@ Con lo que pudimos correctamente hacer las conexiones pertinentes con la protobo
 
 <img width="490" alt="Captura de Pantalla 2022-11-27 a la(s) 22 58 11" src="https://user-images.githubusercontent.com/118226099/204197315-61d54d8d-6176-4602-b624-87b4009ed399.png">
 
-Una cosa importante de este apartado fue que como siempre el numero que el usuario inserte en la app inventor será un string, en este caso en el código de Arduino tuvimos que hacer que ese string que se toma de la base de firebase y lo convierte a int para que sea un número que se pueda posteriormente mostrar correctamente en el display de esta forma:
+Una cosa importante de este apartado fue que como siempre el numero que el usuario inserte en la app inventor será un string, en este caso en el código de Arduino tuvimos que hacer que ese string que se toma de la base de firebase, lo convierta a int con la función de toInt para que sea un número que se pueda posteriormente mostrar correctamente en el display de esta forma: (En este caso probamos con el 6)
+
+<img width="113" alt="Captura de Pantalla 2022-11-27 a la(s) 23 03 08" src="https://user-images.githubusercontent.com/118226099/204197809-14305731-66b3-49af-9405-775ea55c5e30.png">
 
 <img width="666" alt="Captura de Pantalla 2022-11-27 a la(s) 22 54 04" src="https://user-images.githubusercontent.com/118226099/204196823-e203e545-ee08-42f8-bef1-699e5faae29c.png">
 
