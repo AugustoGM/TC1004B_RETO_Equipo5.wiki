@@ -1,4 +1,4 @@
-Otro paso importante para el funcionamiento completo de todo el sistema, fue la creación de la aplicación que tendrá como objetivo el leer todos los datos que los sensores estén detectando que estos mismos gracias a la ESP32 se van mandando a la firebase la cual tendrá como objetivo mandar estos mismos datos a la aplicación. Además de que la aplicación tendrá también el funcionamiento de poder poner un dígito y un nombre de usuario, por lo que el dígito que se ponga se mostrará en el display que esta conectado en la protoboard a la ESP32.
+Otro paso importante para el funcionamiento completo de todo el sistema, fue la creación de la aplicación, que tendrá como objetivo el leer todos los datos que los sensores estén detectando gracias a la ESP32 con lo que se van mandando a la firebase y asimismo la app leerá estos datos de la firebase y los mostrara en la aplicación. Además de que la aplicación tendrá también el funcionamiento de poder poner un dígito y un nombre de usuario el cual se mandará a la firebase y con ello el display podrá acceder a la firebase leyendo este número y mostrándolo en el display de 7 segmentos.
 
 Primeramente entraremos a App Inventor IMT en la siguiente liga: http://www.appinventor.mit.edu
 
@@ -6,8 +6,10 @@ Posteriormente le daremos en create Apps! y podremos iniciar sesión con google 
 
 <img width="651" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/204063172-4ba76e6f-93ed-476e-a9e1-8039b6af1764.png">
 
-Ahora le añadiremos labels que mostrarán cada una de nuestras variables que se leerán desde la firebase y también añadiremos otros labels en 0 los cuales serán las cantidades que se estarán leyendo de cada sensor y que se irán imprimiendo en la aplicación. Continuaremos poniendo un txt para que el usuario pueda insertar el dígito y su nombre, y por último un botón de enviar que estará encargado de mandar este dígito y el nombre a la firebase que posteriormente el dígito que se imprima en la firebase se mostrará en nuestro display.
-<img width="577" alt="Captura de Pantalla 2022-11-25 a la(s) 17 27 24" src="https://user-images.githubusercontent.com/118226099/204062956-6f287e8a-cd17-4a50-b94e-bf1723e2452f.png">
+Ahora le añadiremos labels que mostrarán cada una de nuestras variables que se leerán desde la firebase y también añadiremos otros labels en 0 los cuales serán los datos que se estarán leyendo de cada sensor y que se irán imprimiendo en la aplicación. Continuaremos poniendo un txt para que el usuario pueda insertar el numero y su nombre, y por último un botón de enviar que estará encargado de mandar este numero y el nombre a la firebase. La pantalla de nuestro proyecto en MIT App inventor completa quedaría de la siguiente forma ya con todo lo que vamos a requerir para el funcionamiento completo, así como las 5 variables de los sensores conectados a la ESP32.
+
+<img width="462" alt="Captura de Pantalla 2022-11-28 a la(s) 0 37 13" src="https://user-images.githubusercontent.com/118226099/204210039-a32c9b42-de42-4ade-8fb2-8f3f8a059646.png">
+
 
 Otro punto importante esque debemos de añadir el elemento de la firebase en la aplicación para que se pueda leer correctamente, arrastrando este elemento abajo del celular que se observa en la pantalla, le daremos click y del lado derecho nos aparecerá un menú de **Properties** en el que debemos de ingresar el api Key de nuestra firebase y también el URL, al igual que donde dice ProjectBucket se deberá poner el nombre donde se estén poniendo todos los datos que captan los sensores en la firebase, en nuestro caso se llama **"test"** que es donde se estan mostrando todos los datos de los sensores en la firebase:
 
