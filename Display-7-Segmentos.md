@@ -62,7 +62,7 @@ Pero ya cuando le demos Ejecutar al script de python ya tanto en la firebase com
 
 <img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 23 15 38" src="https://user-images.githubusercontent.com/118226099/204199277-0a8e9fd9-a582-4cd4-ba80-8cb7f6a9cb2f.png">
 
-También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python, gracias a que al final con los print de los users.key y users.val, se van a estar imprimiendo los datos completos de la firebase ya que no tenemos la condicional if como anteriormente la teníamos de que solo se iba a tomar la etiqueta de "numero" de la firebase.
+También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python, gracias a que al final con los print de los users.key y users.val, se van a estar imprimiendo los datos completos de la firebase.
 
 <img width="732" alt="Captura de Pantalla 2022-11-27 a la(s) 23 31 48" src="https://user-images.githubusercontent.com/118226099/204201224-035c03ef-fcec-4da7-9e2e-a5e43762f8d9.png">
 
