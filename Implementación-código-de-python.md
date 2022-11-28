@@ -26,9 +26,9 @@ Pero ya cuando le demos Ejecutar al script de python ya tanto en la firebase com
 
 <img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 23 15 38" src="https://user-images.githubusercontent.com/118226099/204199277-0a8e9fd9-a582-4cd4-ba80-8cb7f6a9cb2f.png">
 
-También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python, gracias a que al final con los print de los users.key y users.val, se van a estar imprimiendo los datos completos de la firebase.
+También es importante mencionar que todos los otros valores se van a estar leyendo de la firebase y escribiéndolos en la consola de python, gracias a que al final con los print de los users.key para las etiquetas de los nombres de las variables y users.val para los valores de los datos que captan los sensores en la firebase, se van a estar imprimiendo los datos completos de la firebase como se muestra igual que la firebase.
 
-<img width="732" alt="Captura de Pantalla 2022-11-27 a la(s) 23 31 48" src="https://user-images.githubusercontent.com/118226099/204201224-035c03ef-fcec-4da7-9e2e-a5e43762f8d9.png">
+<img width="689" alt="Captura de Pantalla 2022-11-28 a la(s) 13 53 09" src="https://user-images.githubusercontent.com/118226099/204368330-f7be5150-eaef-4348-963a-b0b34f4bf33d.png">
 
 <img width="303" alt="Captura de Pantalla 2022-11-27 a la(s) 23 10 30" src="https://user-images.githubusercontent.com/118226099/204198688-68a6e672-4b60-4283-bb3d-369d602d85b9.png">
 
