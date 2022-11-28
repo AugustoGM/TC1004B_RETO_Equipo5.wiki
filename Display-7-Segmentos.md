@@ -34,7 +34,15 @@ Una cosa importante de este apartado fue que como siempre el numero que el usuar
 
 <img width="327" alt="Captura de Pantalla 2022-11-27 a la(s) 23 37 43" src="https://user-images.githubusercontent.com/118226099/204202006-324bd129-451d-4c12-a578-c490feb2af3e.png">
 
-Ahora por último se ocupo de un código base para conectar este dígito que se inserta con el programa de Python haciendo que Python pueda mandar un mensaje a la firebase en el campo de "usuario" que se va a mostrar en la aplicación tambíen en el apartado de usuario , el cual indicara que el número es mayor a 9 y se leerá correctamente dentro de python mostrándolo en la consola y mandándolo a la firebase para que la app puedan leerlo y mostrarlo en forma de mensaje en la app. Primeramente observamos que el código de python va a inicializar la firebase con nuestros datos que fueron copiados del apartado de la firebase
+Ahora por último se ocupo de un código base para conectar este dígito que se inserta con el programa de Python haciendo que Python pueda mandar un mensaje a la firebase en el campo de "usuario" que se va a mostrar en la aplicación tambíen en el apartado de usuario , el cual indicara que el número es mayor a 9 y se leerá correctamente dentro de python mostrándolo en la consola y mandándolo a la firebase para que la app puedan leerlo y mostrarlo en forma de mensaje en la app. Primeramente observamos que el código de python va a inicializar la firebase con nuestros datos que fueron copiados del apartado de la firebase, importamos el pyrebase que es especifico de python para poder ocupar las funciones de lectura de la firebase y se pueda conectar correctamente con la firebase, y en el apartado de config pondremos todos nuestros datos de nuestra firebase los cuales estan en la configuran del proyecto de la firebase:
+
+<img width="466" alt="Captura de Pantalla 2022-11-28 a la(s) 12 10 56" src="https://user-images.githubusercontent.com/118226099/204350036-18cc868a-4edf-42c3-ae6f-53d91222dbdb.png">
+
+Observándose de esta forma:
+
+<img width="635" alt="Captura de Pantalla 2022-11-28 a la(s) 12 12 13" src="https://user-images.githubusercontent.com/118226099/204350247-187bb930-c030-4fb7-86a1-8ec070fac262.png">
+
+Copiando así los datos que aparecen en config, en el código de python en el mismo apartado de config:
 
 <img width="910" alt="Captura de Pantalla 2022-11-27 a la(s) 22 46 59" src="https://user-images.githubusercontent.com/118226099/204196055-60730e5c-1dbd-4642-8069-7f159386de29.png">
 
