@@ -18,7 +18,7 @@ Otro punto importante esque debemos de añadir el elemento de la firebase en la 
 
 <img width="223" alt="Captura de Pantalla 2022-11-25 a la(s) 17 30 27" src="https://user-images.githubusercontent.com/118226099/204063070-0abb9a64-3fb8-4be5-8755-abb3242030c3.png">
 
-Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los datos que están captando los sensores en ese preciso momento y también estará tomando los valores de usuario que estamos mandando de numero y nombre que también se escribirán en el apartado de **"Usuario:"** y **"Número:"**, Primeramente es importante explicar que Los valores de usuario y número se están mandando a la firebase con ayuda de este apartado de bloques en la aplicación, el cual indica que al dar click en el botón enviar se va a llamar a nuestra firebase la cual guardara el primer dato con la etiqueta de nombre y el segundo dato con la etiqueta de usuario que se estan poniendo en los txt respectivos de la aplicación y se irán mostrando en la firebase con el nombre que le pusimos en las etiquetas rosas; además de que se observa que en el ValueToStore de numero se tiene un bloque de math debido a que como es formato de numeros lo que se esta guardando en ese txt necesitamos que se envíe correctamente como un número.
+Primeramente es importante explicar que Los valores de usuario y número se están mandando a la firebase con ayuda de este apartado de bloques en la aplicación, el cual indica que al dar click en el botón enviar se va a llamar a nuestra firebase la cual guardara el primer dato con la etiqueta de nombre y el segundo dato con la etiqueta de usuario que se estan poniendo en los txt respectivos de la aplicación y se irán mostrando en la firebase con el nombre que le pusimos en las etiquetas rosas; además de que se observa que en el ValueToStore de numero se tiene un bloque de math debido a que como es formato de numeros lo que se esta guardando en ese txt necesitamos que se envíe correctamente como un número.
 
 <img width="585" alt="Captura de Pantalla 2022-11-28 a la(s) 0 44 56" src="https://user-images.githubusercontent.com/118226099/204211322-ece9c9c3-c014-4d60-911f-96d46d8d64be.png">
 
@@ -26,20 +26,15 @@ Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los da
 
 <img width="341" alt="Captura de Pantalla 2022-11-28 a la(s) 0 39 02" src="https://user-images.githubusercontent.com/118226099/204210347-845113d4-da9d-4734-9fac-7dcf1a0beb44.png">
 
+<img width="330" alt="Captura de Pantalla 2022-11-28 a la(s) 0 48 26" src="https://user-images.githubusercontent.com/118226099/204212027-e305392b-d809-4825-ab46-671f273b9510.png">
 
+Continuando con la explicación, ahora los datos que se estarán enviando desde el código de Arduino a la firebase se estarán leyendo también por la aplicación; con lo que el siguiente conjunto de bloques muestra que cuando la firebase este cambiando progresivamente se va  a obtener la etiqueta con el get tag y en los recuadros rosas deberemos de poner el nombre de las etiquetas que nosotros declaramos en el código de Arduino o también lo puedes checar como se esta mandando el nombre de la etiqueta en la firebase para que se puedan obtener estos datos correctamente. Gracias a esto, con la ayuda finalmente del bloque verde obscuro de set podremos hacer que los label que inicialmente teníamos marcados con 0, puedan ir poniendo los datos que se están constantemente cambiando en la firebase y esto con ayuda del bloque naranja de get Value con ello se obtendrán estos datos para irlos constantemente cambiando también en la app gracias a que formamos un ciclo completo con la ayuda de if y else if.
 
+<img width="399" alt="Captura de Pantalla 2022-11-28 a la(s) 0 55 31" src="https://user-images.githubusercontent.com/118226099/204213147-12fb5bbe-769c-41fc-9ba2-814a23a92825.png">
 
-Con ello podemos definir el código que tenemos en python el cual ayuda a este apartado, debido a que cuando el número sea menor que 9 se mantendrá en el campo de usuario el nombre de la persona que se mando por la app inventor ya que de esta forma se observan los bloques de la app Inventor, los cuales se indican con este apartado que ayuda a que cuando la persona ingrese los datos en los campos de texto y le de click al botón enviar, se obtendrán estos datos y se mandarán a la firebase de forma correcta
+En conjunto con los condicionales if que con la ayuda de los bloques para obtener los datos de la firebase, tendremos que agregar más else if, abriremos la tuerca que aparece en azul y arrastraremos el bloque de else if para el lado derecho y de esta forma añadiremos más bloques condicionales para poder poner los demás etiquetas de lectura de los sensores.
 
-<img width="693" alt="Captura de Pantalla 2022-11-27 a la(s) 14 12 40" src="https://user-images.githubusercontent.com/118226099/204157482-f6e36f26-47b6-427e-9d0a-e9cdc3a5bb10.png">
+<img width="676" alt="Captura de Pantalla 2022-11-28 a la(s) 0 57 07" src="https://user-images.githubusercontent.com/118226099/204213400-b26bad06-7120-40a7-8ec4-3e405619ee22.png">
 
-Por otra parte tenemos este apartado de bloques que hace que de la firebase se puedan ir leyendo todos los datos correctamente y también se pueda leer el apartado de usuario para que con ayuda del código de python cuando el dígito sea mayor que 9 en este campo de usuario pueda leer el mensaje de "El número es mayor que 9" que se envía de python a la firebase y pueda obtener el valor y así mostrarlo en el campo de usuario:
-
-<img width="531" alt="Captura de Pantalla 2022-11-27 a la(s) 14 15 13" src="https://user-images.githubusercontent.com/118226099/204157593-e66286fa-5158-4fbb-87f2-fe6b1b41eb48.png">
-
-
-Y por último se mostrará en el caso de que ingresemos un número mayor a 9 como en esta caso ingresamos un 12 y se mostrará en la pantalla de la app que el valor que ingresamos es mayor a 9 debido a que como tenemos el código de python hacemos una condicional la cual identifique este caso y mande el mensaje a la firebase
-
-
- y también se observa en nuestro display que se muestra un guión debido a que es mayor que 9, en la base de datos de firebase se observa que datos se están leyendo y que el mensaje esta saliendo también en la firebase:
+Finalmente podremos tener el funcionamiento completo de todo lo que implica la aplicación y la lectura de los datos de la firebase, así como también la implementación correcta del poder mandar los valores que la persona pueda ir poniendo en usuario y nombre para que se escriban correctamente dentro de la firebase y a su vez también poder leerlos de la firebase para mostrarlos en la aplicación.
 
