@@ -48,6 +48,17 @@ También es importante mencionar que todos los otros valores se van a estar leye
  
 De otra forma cuando se tenga un número que sea menor a 9 y corramos el programa de python, no mandará ningún mensaje solo la lectura de los sensores aparecerá correctamente en la consola de python:
 
+<img width="304" alt="Captura de Pantalla 2022-11-27 a la(s) 23 11 45" src="https://user-images.githubusercontent.com/118226099/204198848-a3719bc3-50ab-4624-ae12-216d686b7d6b.png">
+
+<img width="171" alt="Captura de Pantalla 2022-11-27 a la(s) 23 12 07" src="https://user-images.githubusercontent.com/118226099/204198890-ab023630-68b3-4f42-b063-10ae0046a229.png">
+
+
+
+
+
+
+
+
 <img width="327" alt="Captura de Pantalla 2022-11-27 a la(s) 22 45 18" src="https://user-images.githubusercontent.com/118226099/204195883-4903861d-c955-4927-bd15-8a855872d66d.png">
 
 <img width="221" alt="Captura de Pantalla 2022-11-27 a la(s) 22 45 36" src="https://user-images.githubusercontent.com/118226099/204195915-ae766bd1-81a7-4d63-a83d-7c2a275b025e.png">
