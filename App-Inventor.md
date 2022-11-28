@@ -32,7 +32,7 @@ Continuando con la explicación, ahora los datos que se estarán enviando desde 
 
 <img width="399" alt="Captura de Pantalla 2022-11-28 a la(s) 0 55 31" src="https://user-images.githubusercontent.com/118226099/204213147-12fb5bbe-769c-41fc-9ba2-814a23a92825.png">
 
-En conjunto con los condicionales **if** que con la ayuda de los bloques para obtener los datos de la firebase, tendremos que agregar más else if, abriremos la tuerca que aparece en **azul** y arrastraremos el bloque de **else if** para el lado derecho y de esta forma añadiremos más bloques condicionales para poder poner los demás etiquetas de lectura de los sensores.
+En conjunto con los condicionales **if** que con la ayuda de los bloques para obtener los datos de la firebase, tendremos que agregar más **else if**, abriremos la tuerca que aparece en **azul** y arrastraremos el bloque de **else if** para el lado derecho y de esta forma añadiremos más bloques condicionales para poder poner los demás etiquetas de lectura de los sensores.
 
 <img width="676" alt="Captura de Pantalla 2022-11-28 a la(s) 0 57 07" src="https://user-images.githubusercontent.com/118226099/204213400-b26bad06-7120-40a7-8ec4-3e405619ee22.png">
 
