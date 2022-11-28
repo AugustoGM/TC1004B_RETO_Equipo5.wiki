@@ -33,7 +33,7 @@ Una vez que corramos nuestro programa, y que hagamos las pruebas pertinentes pon
 
 Lo que modificaremos en el bloque de código de app inventor para obtener el valor de distancia que se ha subido a la firebase y mostrarlo en la app fue lo siguiente...
 
-![image](https://user-images.githubusercontent.com/103065341/204184222-03f606b9-eb32-4711-8a17-5d9cf4418b0c.png)
+![image](https://user-images.githubusercontent.com/103065341/204204363-9bdc4d9d-7ee6-49bc-b5be-e5e14261e0c5.png)
 
 Cómo se puede observar, en dicho bucle, tenemos un else if que servirá para la distancia medida en centimetors; se obtendrá el tag de la variable tipo int que hemos nombrado en firebase "distancia" que guarda el valor que ya se encuentra subido en la base de datos. Entonces, mediante un set, establece dicho valor de gas en la label de texto correspondiente a gas en la aplicación.
 
