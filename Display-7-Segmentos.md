@@ -16,9 +16,6 @@ Una cosa importante de este apartado fue que como siempre el numero que el usuar
 
 <img width="666" alt="Captura de Pantalla 2022-11-27 a la(s) 22 54 04" src="https://user-images.githubusercontent.com/118226099/204196823-e203e545-ee08-42f8-bef1-699e5faae29c.png">
 
-
-<img width="143" alt="Captura de Pantalla 2022-11-27 a la(s) 22 54 30" src="https://user-images.githubusercontent.com/118226099/204196886-739b1e07-f5e0-4f7e-bca9-d52d36189faa.png">
-
 Ahora por último se ocupo de un código base para conectar este dígito que se inserta con el programa de Python haciendo que Python pueda mandar un mensaje a la app Inventor que se va a mostrar en la aplicación, el cual indicara que el número es mayor a 9 y de otra forma si esque el número es menor que 9, se leerá correctamente dentro de python mostrándolo en la consola y también mandándolo a python para que así también el ESP32 lo pueda leer de la base de datos. Primeramente observamos que el código de python va a inicializar la firebase con nuestros datos que fueron copiados del apartado de la firebase
 
 <img width="910" alt="Captura de Pantalla 2022-11-27 a la(s) 22 46 59" src="https://user-images.githubusercontent.com/118226099/204196055-60730e5c-1dbd-4642-8069-7f159386de29.png">
@@ -28,6 +25,7 @@ Después inicializamos una variable para inicializarla la firebase con los datos
 <img width="1065" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 11" src="https://user-images.githubusercontent.com/118226099/204196512-8e127db0-b1e1-4ed2-8f51-f9f2b3ae27bc.png">
 
 <img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 22" src="https://user-images.githubusercontent.com/118226099/204196542-aafcb2a7-4973-428d-9210-0e70ae10a8b4.png">
+
 
 **La forma representada de cuando un número es mayor a 9: (Se representará en guión)**
 
