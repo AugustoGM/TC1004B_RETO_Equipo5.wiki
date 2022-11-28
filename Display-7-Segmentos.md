@@ -22,19 +22,19 @@ Ahora por último se ocupo de un código base para conectar este dígito que se 
 
 Después inicializamos una variable para inicializarla la firebase con los datos que se ecuentran en config, y con la ayuda del .child se puede llamar el apartado de **"test"** de nuestra firebase haciendo que con el condicional primer condicional if se obtenga el valor del numero y siguiendo con el segundo condicional if pueda tomar en cuenta ese numero y compararlo si esque es mayor a 9, se imprimirá en la firebase en el campo usuario que el elemento es mayor a 9, en la app del celular en se mostrará en **"Usuario:"** ese mensaje y finalmente en el display se mostrará el guión
 
-<img width="1065" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 11" src="https://user-images.githubusercontent.com/118226099/204196512-8e127db0-b1e1-4ed2-8f51-f9f2b3ae27bc.png">
+<img width="1060" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 11" src="https://user-images.githubusercontent.com/118226099/204196512-8e127db0-b1e1-4ed2-8f51-f9f2b3ae27bc.png">
 
 Primeramente en tanto en la firebase como en la app no se mostrará el mensaje de el **"elemento es mayor a 9"** , debido a que aun no se estará corriendo el programa de python.
 
 <img width="335" alt="Captura de Pantalla 2022-11-27 a la(s) 23 16 15" src="https://user-images.githubusercontent.com/118226099/204199374-655d0397-af72-436b-85bb-6b24969b9671.png">
 
-<img width="334" alt="Captura de Pantalla 2022-11-27 a la(s) 23 16 39" src="https://user-images.githubusercontent.com/118226099/204199416-99d1c2a9-082d-4ebf-9b3f-0f83a3fbcf26.png">
+<img width="335" alt="Captura de Pantalla 2022-11-27 a la(s) 23 16 39" src="https://user-images.githubusercontent.com/118226099/204199416-99d1c2a9-082d-4ebf-9b3f-0f83a3fbcf26.png">
 
 Pero ya cuando le demos Ejecutar al script de python ya tanto en la firebase como en la app se mostrara el mensaje **"el elemento es mayor a 9"**
 
 <img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 22" src="https://user-images.githubusercontent.com/118226099/204196542-aafcb2a7-4973-428d-9210-0e70ae10a8b4.png">
 
-<img width="330" alt="Captura de Pantalla 2022-11-27 a la(s) 23 15 38" src="https://user-images.githubusercontent.com/118226099/204199277-0a8e9fd9-a582-4cd4-ba80-8cb7f6a9cb2f.png">
+<img width="333" alt="Captura de Pantalla 2022-11-27 a la(s) 23 15 38" src="https://user-images.githubusercontent.com/118226099/204199277-0a8e9fd9-a582-4cd4-ba80-8cb7f6a9cb2f.png">
 
 **La forma representada de cuando un número es mayor a 9: (Se representará en guión)**
 
@@ -50,34 +50,5 @@ De otra forma cuando se tenga un número que sea menor a 9 y corramos el program
 
 <img width="304" alt="Captura de Pantalla 2022-11-27 a la(s) 23 11 45" src="https://user-images.githubusercontent.com/118226099/204198848-a3719bc3-50ab-4624-ae12-216d686b7d6b.png">
 
-<img width="171" alt="Captura de Pantalla 2022-11-27 a la(s) 23 12 07" src="https://user-images.githubusercontent.com/118226099/204198890-ab023630-68b3-4f42-b063-10ae0046a229.png">
-
-
-
-
-aedaeaddeadeadea
-
-
-
-<img width="327" alt="Captura de Pantalla 2022-11-27 a la(s) 22 45 18" src="https://user-images.githubusercontent.com/118226099/204195883-4903861d-c955-4927-bd15-8a855872d66d.png">
-
-<img width="221" alt="Captura de Pantalla 2022-11-27 a la(s) 22 45 36" src="https://user-images.githubusercontent.com/118226099/204195915-ae766bd1-81a7-4d63-a83d-7c2a275b025e.png">
-
-
-
-
-
-<img width="329" alt="Captura de Pantalla 2022-11-27 a la(s) 23 09 06" src="https://user-images.githubusercontent.com/118226099/204198515-88ec494b-13e8-44ab-8351-a3c5e0eee5b9.png">
-
-<img width="303" alt="Captura de Pantalla 2022-11-27 a la(s) 23 10 30" src="https://user-images.githubusercontent.com/118226099/204198688-68a6e672-4b60-4283-bb3d-369d602d85b9.png">
-
-<img width="268" alt="Captura de Pantalla 2022-11-27 a la(s) 23 10 45" src="https://user-images.githubusercontent.com/118226099/204198718-52a552e7-3768-4261-9e38-b7ee77a210b6.png">
-
-
-
-<img width="306" alt="Captura de Pantalla 2022-11-27 a la(s) 23 11 10" src="https://user-images.githubusercontent.com/118226099/204198772-e0d5b93e-de9d-405e-95e5-1140b07be4e4.png">
-
-<img width="304" alt="Captura de Pantalla 2022-11-27 a la(s) 23 11 45" src="https://user-images.githubusercontent.com/118226099/204198848-a3719bc3-50ab-4624-ae12-216d686b7d6b.png">
-
-<img width="171" alt="Captura de Pantalla 2022-11-27 a la(s) 23 12 07" src="https://user-images.githubusercontent.com/118226099/204198890-ab023630-68b3-4f42-b063-10ae0046a229.png">
+<img width="304" alt="Captura de Pantalla 2022-11-27 a la(s) 23 12 07" src="https://user-images.githubusercontent.com/118226099/204198890-ab023630-68b3-4f42-b063-10ae0046a229.png">
 
