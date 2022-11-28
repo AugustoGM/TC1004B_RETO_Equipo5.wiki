@@ -39,3 +39,19 @@ También es importante mencionar que todos los otros valores se van a estar leye
 
 
 
+
+
+<img width="329" alt="Captura de Pantalla 2022-11-27 a la(s) 23 09 06" src="https://user-images.githubusercontent.com/118226099/204198515-88ec494b-13e8-44ab-8351-a3c5e0eee5b9.png">
+
+<img width="303" alt="Captura de Pantalla 2022-11-27 a la(s) 23 10 30" src="https://user-images.githubusercontent.com/118226099/204198688-68a6e672-4b60-4283-bb3d-369d602d85b9.png">
+
+<img width="268" alt="Captura de Pantalla 2022-11-27 a la(s) 23 10 45" src="https://user-images.githubusercontent.com/118226099/204198718-52a552e7-3768-4261-9e38-b7ee77a210b6.png">
+
+
+
+<img width="306" alt="Captura de Pantalla 2022-11-27 a la(s) 23 11 10" src="https://user-images.githubusercontent.com/118226099/204198772-e0d5b93e-de9d-405e-95e5-1140b07be4e4.png">
+
+<img width="304" alt="Captura de Pantalla 2022-11-27 a la(s) 23 11 45" src="https://user-images.githubusercontent.com/118226099/204198848-a3719bc3-50ab-4624-ae12-216d686b7d6b.png">
+
+<img width="171" alt="Captura de Pantalla 2022-11-27 a la(s) 23 12 07" src="https://user-images.githubusercontent.com/118226099/204198890-ab023630-68b3-4f42-b063-10ae0046a229.png">
+
