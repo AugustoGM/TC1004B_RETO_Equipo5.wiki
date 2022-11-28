@@ -61,14 +61,20 @@ La segunda función llamada loop, se encarga de enviar un mensaje a la base de d
 <img width="590" alt="Captura de Pantalla 2022-11-18 a la(s) 13 42 16" src="https://user-images.githubusercontent.com/118226099/202788912-2c3a21ef-df02-4ac7-9722-ba6718f904ed.png">
 
 
-También dependiendo de los valores obtenidos se pueden obtener mensajes en la consola, por ejemplo, si se da algún error.
+También dependiendo de los valores obtenidos se pueden obtener mensajes en la consola, por ejemplo, si se da algún error. Gracias al condicional de if que usamos con la función respectiva de Firebase.RDTB.setFloat se pudieron mandar correctamente las variables de hic, hif y humidity que corresponden a las 3 variables que vamos a estar mandando a la firebase de la detección del sensor de temperatura. Además de que pusimos el "test" para mandarlo a ese apartado de la firebase y poniendo las etiquetas pertinentes para cada una de las 3 variables: 
 
-Partiendo de un código base se realizaron diferentes cambios para que pudiera funcionar correctamente la conexión con el esp32 y también con los datos de la firebase para que se pudieran capturar correctamente. Los primeros cambios que se hicieron fueron en el inicio del código para adaptar los valores a los del equipo, es decir, agregar la conexión a internet, el usuario, el api Key y el enlace de la base de datos, también se agregó la librería DHT sensor y se definió la variable necesaria para el funcionamiento del sensor.
-Los siguientes cambios fueron realizados en la función loop, donde se enviaba el valor del contador y de un número float a la base de datos, mientras que con los cambios se daban los valores obtenidos de temperatura en cada unidad y de la humedad relativa. Para obtener dichos valores se crearon las variables correspondientes, que llamaban a funciones como read o computeHeatIndex.
-Y se agregaron en las diferentes sentencias condicionales, donde también se indica el mensaje con el que se identificarán en la base de datos. Por lo que al final podemos ver en nuestra firebase que se muestran los datos en tiempo real de estas primeras dos variables, las cuales también en conjunto tenemos la temperatura dada en Farenheit y en Celsius y la Humedad, junto con los datos que los demás sensores están capturando: 
+<img width="569" alt="Captura de Pantalla 2022-11-28 a la(s) 2 56 23" src="https://user-images.githubusercontent.com/118226099/204235330-14bd3db0-8b09-48a7-b2fe-3592fd12afab.png">
+
+Con ello también tenemos que conectar estos datos que se estan mandando a la firebase para que también la app los pueda leer y escribir correctamente dentro de la app, es por ello que con los siguientes bloques los cuales se explicaron más a detalle en el apartado de App Invento, pudimos obtener gracias al get Tag el valor de la etiqueta de temperatura(C), temperatura(F) y humedad; las cuales estas etiquetas de color rosa deben tener el mismo nombre de como las tenemos en la firebase para que así pueda leer el dato que se esta mandando a la firebase:
+
+<img width="437" alt="Captura de Pantalla 2022-11-28 a la(s) 2 59 14" src="https://user-images.githubusercontent.com/118226099/204235964-c8e8c3da-60ac-461a-b1f3-bb4a3def46e0.png">
+
+Por lo que al final podemos ver en nuestra firebase que se muestran los datos en tiempo real de estas primeras dos variables, las cuales también en conjunto tenemos la temperatura dada en Farenheit y en Celsius y la Humedad, junto con los datos que los demás sensores están capturando, además de que también se estan escribiendo en nuestra aplicación gracias a que se estan leyendo los mismos datos de la firebase y escribiéndolos con un set al label y un getValue para poner esos datos en el label correspondiente de cada variable. 
 
 ![image](https://user-images.githubusercontent.com/118226099/204203933-73f83a55-1399-416a-bbec-67d755e6e156.png)
 
+<img width="349" alt="Captura de Pantalla 2022-11-28 a la(s) 3 01 48" src="https://user-images.githubusercontent.com/118226099/204236473-84f5ca25-d992-4049-ad0c-047c8fa4ea80.png">
 
-
-
+Partiendo de un código base se realizaron diferentes cambios para que pudiera funcionar correctamente la conexión con el esp32 y también con los datos de la firebase para que se pudieran capturar correctamente. Los primeros cambios que se hicieron fueron en el inicio del código para adaptar los valores a los del equipo, es decir, agregar la conexión a internet, el usuario, el api Key y el enlace de la base de datos, también se agregó la librería DHT sensor y se definió la variable necesaria para el funcionamiento del sensor.
+Los siguientes cambios fueron realizados en la función loop, donde se enviaba el valor del contador y de un número float a la base de datos, mientras que con los cambios se daban los valores obtenidos de temperatura en cada unidad y de la humedad relativa. Para obtener dichos valores se crearon las variables correspondientes, que llamaban a funciones como read o computeHeatIndex.
+Y se agregaron en las diferentes sentencias condicionales, donde también se indica el mensaje con el que se identificarán en la base de datos. 
