@@ -8,8 +8,7 @@ Posteriormente le daremos en create Apps! y podremos iniciar sesión con google 
 
 Ahora le añadiremos labels que mostrarán cada una de nuestras variables que se leerán desde la firebase y también añadiremos otros labels en 0 los cuales serán los datos que se estarán leyendo de cada sensor y que se irán imprimiendo en la aplicación. Continuaremos poniendo un txt para que el usuario pueda insertar el numero y su nombre, y por último un botón de enviar que estará encargado de mandar este numero y el nombre a la firebase. La pantalla de nuestro proyecto en MIT App inventor completa quedaría de la siguiente forma ya con todo lo que vamos a requerir para el funcionamiento completo, así como las 5 variables de los sensores conectados a la ESP32.
 
-<img width="462" alt="Captura de Pantalla 2022-11-28 a la(s) 0 37 13" src="https://user-images.githubusercontent.com/118226099/204210039-a32c9b42-de42-4ade-8fb2-8f3f8a059646.png">
-
+<img width="462" alt="Captura de Pantalla 2022-11-28 a la(s) 0 38 15" src="https://user-images.githubusercontent.com/118226099/204210222-b9c2e56f-9d39-4ae3-97fa-429bb62953f8.png">
 
 Otro punto importante esque debemos de añadir el elemento de la firebase en la aplicación para que se pueda leer correctamente, arrastrando este elemento abajo del celular que se observa en la pantalla, le daremos click y del lado derecho nos aparecerá un menú de **Properties** en el que debemos de ingresar el api Key de nuestra firebase y también el URL, al igual que donde dice ProjectBucket se deberá poner el nombre donde se estén poniendo todos los datos que captan los sensores en la firebase, en nuestro caso se llama **"test"** que es donde se estan mostrando todos los datos de los sensores en la firebase:
 
@@ -19,13 +18,16 @@ Otro punto importante esque debemos de añadir el elemento de la firebase en la 
 
 <img width="223" alt="Captura de Pantalla 2022-11-25 a la(s) 17 30 27" src="https://user-images.githubusercontent.com/118226099/204063070-0abb9a64-3fb8-4be5-8755-abb3242030c3.png">
 
+Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los datos que están captando los sensores en ese preciso momento y también estará tomando los valores de usuario que estamos mandando de numero y nombre que también se escribirán en el apartado de **"Usuario:"** y **"Número:"**, Primeramente es importante explicar que Los valores de usuario y número se están mandando a la firebase con ayuda de este apartado de bloques en la aplicación, el cual indica que al dar click en el botón enviar se va a llamar a nuestra firebase la cual guardara el primer dato con la etiqueta de nombre y el segundo dato con la etiqueta de usuario que se estan poniendo en los txt respectivos de la aplicación y se irán mostrando en la firebase con el nombre que le pusimos en las etiquetas rosas; además de que se observa que en el ValueToStore de numero se tiene un bloque de math debido a que como es formato de numeros lo que se esta guardando en ese txt necesitamos que se envíe correctamente como un número.
+
+<img width="585" alt="Captura de Pantalla 2022-11-28 a la(s) 0 44 56" src="https://user-images.githubusercontent.com/118226099/204211322-ece9c9c3-c014-4d60-911f-96d46d8d64be.png">
+
+Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los datos que están captando los sensores en ese preciso momento y también estará tomando los valores de usuario que estamos mandando a la base de datos de firebase de numero y nombre que también se escribirán en el apartado de **"Usuario:"** y **"Número:"**. Al igual se observa que estos datos se mandan a la firebase correctamente y se imprimen en el apartado de **"test"** correctamente junto con los otros sensores que se están leyendo en la firebase y a su vez en la app.
+
+<img width="341" alt="Captura de Pantalla 2022-11-28 a la(s) 0 39 02" src="https://user-images.githubusercontent.com/118226099/204210347-845113d4-da9d-4734-9fac-7dcf1a0beb44.png">
 
 
-Pudiéndolo poner a prueba en nuestro teléfono celular el cual mostrará los datos que están captando los sensores en ese preciso momento y se mostrará de la siguiente forma ya pudiendo poner el dígito y el nombre que queramos que de la misma forma ese dígito se estará mandando al display, Acá se observa que mandamos un 6 como dígito y se observa en el display y también se observan los datos que en ese momento los sensores estaban captando:
 
-![image](https://user-images.githubusercontent.com/118226099/204157399-50a7f697-6030-4749-b826-854de5dfaa42.png)
-
-![image](https://user-images.githubusercontent.com/118226099/204157367-c679db3d-8c21-451b-bf8c-c5ade1695064.png)
 
 Con ello podemos definir el código que tenemos en python el cual ayuda a este apartado, debido a que cuando el número sea menor que 9 se mantendrá en el campo de usuario el nombre de la persona que se mando por la app inventor ya que de esta forma se observan los bloques de la app Inventor, los cuales se indican con este apartado que ayuda a que cuando la persona ingrese los datos en los campos de texto y le de click al botón enviar, se obtendrán estos datos y se mandarán a la firebase de forma correcta
 
