@@ -1,4 +1,4 @@
-Empezando con la implementación del display de 7 segmentos, primeramente se utilizaron las siguientes conexiones tomando como base el siguiente diagrama el cual indicaba correctamente donde se iba a conectar cada pin para formar el número correctamente donde se iba a conectar cada uno de los jumpers, así como también el conectar correctamente la tierra al display.
+Empezando con la implementación del display de 7 segmentos, se utilizaron diferentes conexiones tomando como base el siguiente diagrama el cual indicaba correctamente donde se iba a conectar cada pin para formar el número deseado de manera adecuada, así como también el conectar correctamente la tierra (GND) al display.
 
 <img width="802" alt="Captura de Pantalla 2022-11-25 a la(s) 16 35 10" src="https://user-images.githubusercontent.com/118226099/204060642-10690aa4-665b-47af-97c8-f2686cd44f06.png">
 
