@@ -46,9 +46,9 @@ Copiando así los datos que aparecen en config, en el código de python en el mi
 
 <img width="1151" alt="Captura de Pantalla 2022-11-28 a la(s) 13 43 36" src="https://user-images.githubusercontent.com/118226099/204366702-064b36df-8148-4534-bf3d-0a09009fee94.png">
 
-Después inicializamos una variable para inicializarla la firebase con los datos que se ecuentran en config, y con la ayuda del .child se puede llamar el apartado de **"test"** de nuestra firebase haciendo que con el condicional primer condicional if se obtenga el valor del numero y siguiendo con el segundo condicional if pueda tomar en cuenta ese numero y compararlo si esque es mayor a 9, se imprimirá en la firebase en el campo usuario que el elemento es mayor a 9, en la app del celular en se mostrará en **"Usuario:"** ese mensaje y finalmente en el display se mostrará el guión
+Después inicializamos una variable para inicializarla la firebase con los datos que se ecuentran en config, y con la ayuda del .child se puede llamar el apartado de **"test"** de nuestra firebase haciendo que con el condicional primer condicional if se obtenga el valor del numero y siguiendo con el segundo condicional if pueda tomar en cuenta ese numero y compararlo si esque es mayor a 9, se imprimirá en la firebase en el campo usuario que el elemento es mayor a 9, en la app del celular en se mostrará en **"Usuario:"** ese mensaje.
 
-<img width="1060" alt="Captura de Pantalla 2022-11-27 a la(s) 22 51 11" src="https://user-images.githubusercontent.com/118226099/204196512-8e127db0-b1e1-4ed2-8f51-f9f2b3ae27bc.png">
+<img width="1121" alt="Captura de Pantalla 2022-11-28 a la(s) 13 46 54" src="https://user-images.githubusercontent.com/118226099/204367258-df706afc-1664-4149-8a82-d588fd0f06ac.png">
 
 Primeramente en tanto en la firebase como en la app no se mostrará el mensaje de el **"elemento es mayor a 9"** , debido a que aun no se estará corriendo el programa de python.
 
