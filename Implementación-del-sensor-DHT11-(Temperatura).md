@@ -65,9 +65,9 @@ También dependiendo de los valores obtenidos se pueden obtener mensajes en la c
 
 Partiendo de un código base se realizaron diferentes cambios para que pudiera funcionar correctamente la conexión con el esp32 y también con los datos de la firebase para que se pudieran capturar correctamente. Los primeros cambios que se hicieron fueron en el inicio del código para adaptar los valores a los del equipo, es decir, agregar la conexión a internet, el usuario, el api Key y el enlace de la base de datos, también se agregó la librería DHT sensor y se definió la variable necesaria para el funcionamiento del sensor.
 Los siguientes cambios fueron realizados en la función loop, donde se enviaba el valor del contador y de un número float a la base de datos, mientras que con los cambios se daban los valores obtenidos de temperatura en cada unidad y de la humedad relativa. Para obtener dichos valores se crearon las variables correspondientes, que llamaban a funciones como read o computeHeatIndex.
-Y se agregaron en las diferentes sentencias condicionales, donde también se indica el mensaje con el que se identificarán en la base de datos. Por lo que al final podemos ver en nuestra firebase que se muestran las dos variables junto con los datos que el sensor DHT11 esta capturando que es la temperatura y la humedad:
+Y se agregaron en las diferentes sentencias condicionales, donde también se indica el mensaje con el que se identificarán en la base de datos. Por lo que al final podemos ver en nuestra firebase que se muestran los datos en tiempo real de estas primeras dos variables, las cuales también en conjunto tenemos la temperatura dada en Farenheit y en Celsius y la Humedad, junto con los datos que los demás sensores están capturando: 
 
-<img width="627" alt="Captura de Pantalla 2022-11-18 a la(s) 13 47 00" src="https://user-images.githubusercontent.com/118226099/202789675-64232302-8f56-4213-8d50-85e4accf630d.png">
+![image](https://user-images.githubusercontent.com/118226099/204203933-73f83a55-1399-416a-bbec-67d755e6e156.png)
 
 
 
