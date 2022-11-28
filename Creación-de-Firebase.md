@@ -17,3 +17,26 @@ Seguido de esto, se da la opción de habilitar Google Analytics, la cual no es n
 ![image](https://user-images.githubusercontent.com/105377449/204259077-855a6cdd-8b99-469e-b970-3e33f4f69e06.png)
 
 Con esto hecho, esperamos a que se cree el proyecto y podremos acceder a la página principal que servirá como consola del mismo.
+
+![image](https://user-images.githubusercontent.com/105377449/204259737-b657c70a-9c48-4249-9694-f4a102032906.png)
+
+Ahora se establecerán los métodos de autenticación para la aplicación, seleccionando la opción Authentificacion ubicada en Categorías de producto > Compilación > Authentification.
+
+![image](https://user-images.githubusercontent.com/105377449/204260644-8dc4879e-074b-4017-b94d-6a727c34ec79.png)
+
+En donde al dar Comenzar, visualizaremos todas las opciones disponibles, como permitir la autentificación por correo electrónico o por diferentes redes sociales, así como para habilitarla a usuarios anónimos.
+
+![image](https://user-images.githubusercontent.com/105377449/204261163-fd0337bf-0ac2-4ae9-9745-3a44eb141356.png)
+
+Para este proyecto se habilitará a usuarios anónimos, en donde solo se requerirá de la creación de una cuenta temporal.
+
+![image](https://user-images.githubusercontent.com/105377449/204261847-49190cad-126a-472a-9bf8-efe4d1cd2c7f.png)
+
+Una vez hecho esto, dentro de Compilación crearemos una base de datos que reciba datos en tiempo real.
+
+![image](https://user-images.githubusercontent.com/105377449/204262345-579a0dd1-5308-48e9-8dd9-3bf0a66710a9.png)
+
+En donde solo seleccionaremos Comenzar y podremos configurar esta nueva base, estableciendo primeramente la localización más cercana.
+
+![image](https://user-images.githubusercontent.com/105377449/204262657-a257f354-702a-4c2f-813e-7449578579fe.png)
+
