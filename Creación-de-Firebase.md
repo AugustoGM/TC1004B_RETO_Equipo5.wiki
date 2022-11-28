@@ -40,3 +40,14 @@ En donde solo seleccionaremos Comenzar y podremos configurar esta nueva base, es
 
 ![image](https://user-images.githubusercontent.com/105377449/204262657-a257f354-702a-4c2f-813e-7449578579fe.png)
 
+Después, seleccionamos las reglas de seguridad, las cuales en este caso serán en modo prueba, lo que permitirá la edición de terceros a nuestra base de datos.
+
+![image](https://user-images.githubusercontent.com/105377449/204262928-7eafccc9-d849-4c1e-9eac-afb925ba2f35.png)
+
+Ahora ya podemos ver nuestra base de datos, así como el URL que será necesario a la hora de codificar, además, desde el menú podemos acceder a la configuración del proyecto, donde podremos ver los demás datos a tener en cuenta, como la API Key
+
+![image](https://user-images.githubusercontent.com/105377449/204263850-83b01066-a85b-42fb-bfe2-8fb428817f2d.png)
+
+Con lo que ya tendremos nuestra base de datos lista para recibir valores.
+
+
